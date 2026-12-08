@@ -454,18 +454,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 </div></section>
 
 <section class="on-dark" id="about"><div class="wrap about">
-  <div class="portrait"><svg class="face" viewBox="0 0 200 250" role="img" aria-label="Ein gezeichnetes lustiges Gesicht als Platzhalter, bis mein Porträt fertig ist">
-    <ellipse class="head" cx="100" cy="128" rx="68" ry="80"/>
-    <path class="hair" d="M36 112 C30 52 78 26 112 38 C150 28 176 66 164 112 C150 84 132 72 104 74 C74 70 52 84 36 112Z"/>
-    <path class="line" d="M58 100 Q72 86 88 96"/><path class="line" d="M114 90 Q130 78 146 92"/>
-    <ellipse class="white" cx="74" cy="118" rx="14" ry="15"/><ellipse class="white" cx="130" cy="116" rx="14" ry="15"/>
-    <g class="pupil" data-cx="74" data-cy="118"><circle class="eye" cx="74" cy="118" r="7"/><circle class="shine" cx="76.5" cy="115.5" r="2.4"/></g>
-    <g class="pupil" data-cx="130" data-cy="116"><circle class="eye" cx="130" cy="116" r="7"/><circle class="shine" cx="132.5" cy="113.5" r="2.4"/></g>
-    <path class="line thin" d="M100 128 Q94 146 104 148"/>
-    <path class="mouth" d="M66 164 Q100 204 138 160 Q104 176 66 164Z"/>
-    <path class="tongue" d="M92 180 Q104 196 118 178 Q106 182 92 180Z"/>
-    <circle class="cheek" cx="56" cy="150" r="10"/><circle class="cheek" cx="148" cy="146" r="10"/>
-  </svg></div>
+  <div class="portrait"><video class="photo" src="../img/about-andreas.mp4" poster="../img/about-andreas.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Andreas, lächelnd" style="width:100%;height:100%;object-fit:cover;display:block"></video></div>
   <div>
     <p class="kicker">Über mich</p>
     <h2>Ich bin Andreas.</h2>
@@ -588,6 +577,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 
 (function(){var d=document.querySelector("details.langs");if(!d)return;document.addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.open=false})})();
 </script>
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches){var v=document.querySelector("video.photo");if(v){v.removeAttribute("autoplay");v.pause()}}</script>
 <script>(function(){[].forEach.call(document.querySelectorAll("details.langs a[hreflang]"),function(a){a.addEventListener("click",function(){try{localStorage.setItem("lang",a.getAttribute("hreflang"))}catch(e){}})})})();</script>
 </body>
 </html>
