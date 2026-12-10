@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /media.html
 
 Sitemap: https://andreas.com.py/sitemap.xml
