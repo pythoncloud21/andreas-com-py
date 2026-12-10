@@ -255,6 +255,12 @@ footer nav a:hover{text-decoration:underline}
 .mp .media .lead{margin:-.7rem 0 1.5rem}
 .mp .media ul{margin:0}
 .mp .media img{border-radius:.6rem}
+.mp .media span.q{grid-column:2;font-family:Newsreader,Georgia,serif;font-size:1.12rem;line-height:1.4;color:inherit;margin:.35rem 0 .6rem;max-width:34rem}.mp .media .q small{display:block;font-family:var(--sans);font-size:.82rem;opacity:.65;margin-top:.2rem}
+.mp .media li img,.mp .media i{grid-row:1/4}
+.mp .start{padding-bottom:clamp(3.5rem,7vw,6rem)}.mp .start h2{font-size:clamp(2.1rem,4.2vw,3.3rem);line-height:1.05;margin:0 0 1.75rem}
+.mp .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,3vw,2.5rem)}.mp .card{display:flex;flex-direction:column;color:var(--ink);text-decoration:none}.mp .card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:.6rem}
+.mp .card h3{font-size:1.3rem;margin:1rem 0 .2rem}.mp .card .t,.mp .card .by{font-size:.9rem;opacity:.65;margin:0}.mp .card blockquote{font-family:Newsreader,Georgia,serif;font-size:1.25rem;line-height:1.35;margin:.9rem 0 .5rem}.mp .card .go{margin:auto 0 0;padding-top:.9rem;font-weight:600;color:var(--navy)}.mp .card:hover h3{text-decoration:underline}
+@media(max-width:820px){.mp .cards{grid-template-columns:1fr}.mp .media i{grid-row:auto}.mp .media li img{grid-row:1/5;align-self:start}}
 .mp .media li{scroll-margin-top:5rem}.mp .media li:target{box-shadow:-.5rem 0 0 var(--orange)}
 .mp .on-dark .media ul,.mp .on-dark .media li{border-color:rgba(242,246,249,.16)}
 .mp .on-dark .media a,.mp .on-dark .media b{color:#f2f6f9}
