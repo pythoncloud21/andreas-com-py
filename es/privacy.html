@@ -218,7 +218,8 @@ footer nav a:hover{text-decoration:underline}
   .trace .tag{font-size:30px}.trace .breath{stroke-width:6}.cap{font-size:1rem}
   .prompt{flex-direction:column;border-radius:1.25rem;padding:1rem;align-items:stretch;text-align:center}.prompt span{white-space:normal}
 }
-@media(max-width:980px){.bar nav{display:none}}
+.bar .pill.sm{white-space:nowrap;flex:none}
+@media(max-width:1060px){.bar nav{display:none}}
 @media(max-width:340px){.brand span{display:none}}
 @media(max-width:400px){.bar .wrap{gap:.4rem}.langs{margin:0}.bar .pill.sm{padding-left:.8rem;padding-right:.8rem;font-size:.82rem}.dock .pill{padding-left:.5rem;padding-right:.5rem;font-size:.92rem;white-space:nowrap;min-width:0}}
 .motto{font-size:clamp(1.2rem,2.6vw,1.75rem);font-weight:650;letter-spacing:-.02em;color:var(--navy);margin:.5rem 0 1.4rem}
@@ -291,11 +292,11 @@ footer nav a:hover{text-decoration:underline}
   <a class="brand" href="../es/#top"><img src="../logo.svg" alt="">Andreas <span>PlebCoach</span></a>
   <nav><a href="../es/media.html">Videos y podcasts</a><a href="../es/#technology">Tecnología</a><a href="../es/#sessions">Sesiones</a><a href="../es/#about">Sobre mí</a><a href="../es/#questions">Preguntas</a><a href="../es/#contact">Contacto</a></nav>
   <details class="langs" data-lang="es"><summary aria-label="Idioma"><i class="s-en"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#012169"/><path d="M0 0L60 42M60 0L0 42" stroke="#fff" stroke-width="8" fill="none"/><path d="M0 0L60 42M60 0L0 42" stroke="#C8102E" stroke-width="3" fill="none"/><path d="M30 0V42M0 21H60" stroke="#fff" stroke-width="14" fill="none"/><path d="M30 0V42M0 21H60" stroke="#C8102E" stroke-width="8" fill="none"/></svg><span>EN</span></i><i class="s-de"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="14" fill="#000"/><rect y="14" width="60" height="14" fill="#DD0000"/><rect y="28" width="60" height="14" fill="#FFCE00"/></svg><span>DE</span></i><i class="s-es"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#AA151B"/><rect y="10.5" width="60" height="21" fill="#F1BF00"/></svg><span>ES</span></i><svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu"><a href="../privacy.html" hreflang="en" lang="en"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#012169"/><path d="M0 0L60 42M60 0L0 42" stroke="#fff" stroke-width="8" fill="none"/><path d="M0 0L60 42M60 0L0 42" stroke="#C8102E" stroke-width="3" fill="none"/><path d="M30 0V42M0 21H60" stroke="#fff" stroke-width="14" fill="none"/><path d="M30 0V42M0 21H60" stroke="#C8102E" stroke-width="8" fill="none"/></svg><span>English</span></a><a href="../de/privacy.html" hreflang="de" lang="de"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="14" fill="#000"/><rect y="14" width="60" height="14" fill="#DD0000"/><rect y="28" width="60" height="14" fill="#FFCE00"/></svg><span>Deutsch</span></a><a href="../es/privacy.html" hreflang="es" lang="es"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#AA151B"/><rect y="10.5" width="60" height="21" fill="#F1BF00"/></svg><span>Español</span></a></div></details>
-  <a class="pill sm" href="../es/#contact">Preguntame</a>
+  <a class="pill sm" href="../es/#contact">Tu pregunta</a>
 </div></header>
 <main id="top"><div class="page"><div class="wrap">
   <h1>Canales de contacto y privacidad.</h1>
-  <p class="sub">Cómo podés escribirme, qué protege cada canal y qué no. Elegí el que te quede mejor.</p>
+  <p class="sub">Cómo podés escribirme, qué protege cada canal y qué no. Podés usar el que te quede mejor.</p>
   <div class="ways2">
     <h2>Formas de contactarme</h2>
     <div class="way"><h3>Signal <small>lo más privado</small></h3><p><b>Ventajas:</b> Los mensajes y las llamadas están cifrados de extremo a extremo por defecto. Signal casi no guarda datos sobre quién le escribe a quién. Es de código abierto y lo gestiona una fundación sin fines de lucro.</p><p><b>Desventajas:</b> Necesitás la app y un número de teléfono; podés ocultar el número detrás de un nombre de usuario. Menos gente lo usa.</p>
@@ -306,7 +307,7 @@ footer nav a:hover{text-decoration:underline}
     </div>
     <div class="way"><h3>Nostr</h3><p><b>Ventajas:</b> No hace falta número de teléfono ni correo, solo una clave que creás vos. Ninguna empresa lo controla. Los mensajes privados están cifrados.</p><p><b>Desventajas:</b> Los relays que transmiten los mensajes pueden ver algunos datos, según la app que uses. Requiere algo de esfuerzo técnico. Mi dirección (npub) llega pronto.</p>
     </div>
-    <div class="way"><h3>Correo y formulario de contacto</h3><p><b>Ventajas:</b> No necesitás ninguna app; cualquiera puede usarlo.</p><p><b>Desventajas:</b> No está cifrado de extremo a extremo. Tu mensaje pasa por el servicio del formulario y los proveedores de correo y queda en una bandeja de entrada. Por favor, dejá los detalles médicos para nuestra conversación.</p>
+    <div class="way"><h3>Correo y formulario de contacto</h3><p><b>Ventajas:</b> No necesitás ninguna app; cualquiera puede usarlo.</p><p><b>Desventajas:</b> No está cifrado de extremo a extremo. Tu mensaje pasa por el servicio del formulario y los proveedores de correo y queda en una bandeja de entrada. Los detalles médicos están mejor en nuestra conversación.</p>
       <a class="go" href="../es/#contact">Ir al formulario ›</a>
     </div>
     <h2>Este sitio</h2>
@@ -315,7 +316,7 @@ footer nav a:hover{text-decoration:underline}
     <p>El dispositivo funciona de forma local, en tu casa o en una sesión presencial conmigo. Las imágenes se quedan en él, sin conexión y aisladas de toda red. Nada sale de él.</p>
     <h2>Lo que falta</h2>
     <p>Va a seguir una política de privacidad completa: quién es responsable, qué guardo sobre mis clientes y por cuánto tiempo, y qué herramienta uso para las sesiones en línea.</p>
-    <p><a class="pill" href="../es/#contact" style="display:inline-block">Preguntame</a></p>
+    <p><a class="pill" href="../es/#contact" style="display:inline-block">Tu pregunta</a></p>
   </div>
 </div></div></main>
 <footer>
@@ -323,7 +324,7 @@ footer nav a:hover{text-decoration:underline}
 <div class="wrap">
   <nav><a href="../es/privacy.html">Canales de contacto y privacidad</a><a href="../es/business.html">Para empresas</a><a href="../es/media.html">Videos y podcasts</a><a href="../llms.txt">Para asistentes de IA</a></nav>
 </div></footer>
-<div class="dock"><a class="pill" href="../es/#contact">Preguntame</a></div>
+<div class="dock"><a class="pill" href="../es/#contact">Tu pregunta</a></div>
 <script>(function(){var d=document.querySelector("details.langs");if(!d)return;document.addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.open=false})})();</script>
 <script>(function(){[].forEach.call(document.querySelectorAll("details.langs a[hreflang]"),function(a){a.addEventListener("click",function(){try{localStorage.setItem("lang",a.getAttribute("hreflang"))}catch(e){}})})})();</script>
 </body>

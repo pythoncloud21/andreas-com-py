@@ -288,7 +288,9 @@ footer nav a:hover{text-decoration:underline}
   .trace .tag{font-size:30px}.trace .breath{stroke-width:6}.cap{font-size:1rem}
   .prompt{flex-direction:column;border-radius:1.25rem;padding:1rem;align-items:stretch;text-align:center}.prompt span{white-space:normal}
 }
-@media(max-width:980px){.bar nav{display:none}}
+/* the menu fits beside the brand and the button in all three languages; narrower windows hide it */
+.bar nav a{font-size:.8rem;margin-left:.75rem}.bar .wrap{gap:.75rem}.bar .pill.sm{white-space:nowrap;flex:none}.bar .langs{margin:0}
+@media(max-width:1120px){.bar nav{display:none}}
 @media(max-width:340px){.brand span{display:none}}
 @media(max-width:400px){.bar .wrap{gap:.4rem}.langs{margin:0}.bar .pill.sm{padding-left:.8rem;padding-right:.8rem;font-size:.82rem}.dock .pill{padding-left:.5rem;padding-right:.5rem;font-size:.92rem;white-space:nowrap;min-width:0}}
 .motto{font-size:clamp(1.2rem,2.6vw,1.75rem);font-weight:650;letter-spacing:-.02em;color:var(--navy);margin:.5rem 0 1.4rem}
@@ -428,7 +430,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 </div></section>
 
 <section class="tiles-bg" id="formats"><div class="wrap">
-  <div class="head"><h2>Tres formatos.<br>Pensados para su equipo.</h2><p class="sub">Elija uno o combínelos. Lo decidimos juntos en la llamada.</p></div>
+  <div class="head"><h2>Tres formatos.<br>Pensados para su equipo.</h2><p class="sub">Puede elegir uno o combinarlos. Lo decidimos juntos en la llamada.</p></div>
   <div class="tiles">
     <div class="tile a"><h3>Taller para equipos</h3><p>«Calma y curiosidad ante el cambio», de 60 a 90 minutos para hasta 12 personas. Para equipos que enfrentan nuevas herramientas, nuevos planes e IA, y la preocupación que eso trae. Vemos qué hace el cambio con la atención y practicamos técnicas breves que el equipo puede seguir usando.</p></div>
     <div class="tile b"><h3>Coaching para líderes</h3><p>Uno a uno, para quienes cargan con la presión. Más foco, decisiones más tranquilas, la cabeza despejada antes de las conversaciones difíciles. A un ritmo que cabe en una agenda llena.</p></div>
@@ -440,7 +442,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 <section class="how"><div class="wrap side">
   <h2>Cómo empezamos.</h2>
   <ol class="steps">
-    <li><h3>Escríbame</h3><p>Unas líneas: su equipo, qué está pasando, qué formato le interesa.</p></li>
+    <li><h3>Su mensaje</h3><p>Bastan unas líneas: su equipo, qué está pasando, qué formato le interesa.</p></li>
     <li><h3>Una llamada corta</h3><p>Treinta minutos para ver si encaja. Si no encaja, se lo digo. Si encaja, recibe una propuesta escrita con alcance, fechas y precio.</p></li>
     <li><h3>Lo realizamos</h3><p>Taller, coaching o programa. Después tiene lo que necesita Recursos Humanos.</p></li>
   </ol>
@@ -476,8 +478,8 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 </div></section>
 
 <section class="on-dark" id="contact"><div class="wrap">
-  <h2>Pedir una llamada.</h2>
-  <p class="sub">Cuénteme sobre su equipo. Le digo con honestidad si puedo ayudar.</p>
+  <h2>Si lo desea, hablamos.</h2>
+  <p class="sub">Puede contarme sobre su equipo, si lo desea. Le digo con honestidad si puedo ayudar.</p>
   <div class="contact">
     <form>
       <div class="pair"><input type="text" id="company" placeholder="Empresa" aria-label="Empresa" autocomplete="organization"><input type="text" id="size" placeholder="Tamaño del equipo" aria-label="Tamaño del equipo" inputmode="numeric"></div>
@@ -512,7 +514,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 <script>
 (function(){
   // nothing is sent before the button is pressed; the request goes to the same worker as the start page's form
-  var L={"missing": "Por favor indique cómo puedo contactarlo y escriba su mensaje.", "sending": "Enviando…", "ok": "Gracias. Su solicitud está en camino y le respondo personalmente.", "fail": "No funcionó. Su texto sigue aquí: por favor envíelo por Signal o WhatsApp.", "head": "Solicitud desde la página Para empresas", "company": "Empresa", "size": "Tamaño del equipo", "formats": "Le interesa"},v=function(id){return document.getElementById(id).value.trim()};
+  var L={"missing": "Todavía faltan su mensaje y una forma de contactarlo.", "sending": "Enviando…", "ok": "Gracias. Su solicitud está en camino y le respondo personalmente.", "fail": "No funcionó. Su texto sigue aquí: por favor envíelo por Signal o WhatsApp.", "head": "Solicitud desde la página Para empresas", "company": "Empresa", "size": "Tamaño del equipo", "formats": "Le interesa"},v=function(id){return document.getElementById(id).value.trim()};
   document.getElementById("send").addEventListener("click",function(){
     var b=this,note=document.getElementById("sendnote");function say(t){note.textContent=t;note.hidden=false}
     if(!v("reach")||!v("message")){say(L.missing);return}
