@@ -339,6 +339,8 @@ section{padding:clamp(3.5rem,7vw,6rem) 0}
 .steps li:last-child{border-bottom:1px solid var(--rule)}
 .steps li::before{grid-row:1/3;font-family:var(--serif);font-weight:400;font-size:3.4rem;margin:-.35rem 0 0}
 .steps h3,.steps p{grid-column:2}.steps p{max-width:34rem}
+#ai h2{font-size:clamp(1.9rem,3.2vw,2.6rem);text-wrap:balance}
+.ai p{margin:0 0 1rem;max-width:38rem;opacity:.8}.ai .line{font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.2;opacity:1;margin-bottom:1.25rem}.ai p:last-child{margin:0}
 .said{margin:clamp(3rem,7vw,6rem) 0 0;max-width:none;font-size:clamp(1.8rem,3.7vw,3.05rem);line-height:1.1;text-indent:-.02em}
 
 .about{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:center}
@@ -391,7 +393,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   <div class="goal">
     <form id="goalform"><input id="goal" type="text" aria-label="Was möchtest du erreichen?" placeholder="Was möchtest du erreichen?" autocomplete="off"><button class="pill" type="submit">Andreas fragen</button></form>
     <ul class="topics" id="topics">
-      <li><button type="button" data-k="stress druck überforder nerv angespann ruhe">Ruhe unter Stress</button></li><li><button type="button" data-k="fokus konzentr ablenk aufmerksam">Fokus</button></li><li><button type="button" data-k="gewohnheit routine aufhör anfang">Bessere Gewohnheiten</button></li><li><button type="button" data-k="selbstvertrauen selbstbewusst zweifel schüchtern unsicher">Selbstvertrauen</button></li><li><button type="button" data-k="entspann abschalt loslass erhol">Tiefe Entspannung</button></li><li><button type="button" data-k="entscheid wahl wähl feststeck">Klare Entscheidungen</button></li><li hidden><button type="button" class="more" data-k="sprech bühne präsent publikum vortrag rede">Vor Menschen sprechen</button></li><li hidden><button type="button" class="more" data-k="schlaf nacht müde">Schlafroutinen</button></li><li hidden><button type="button" class="more" data-k="nervös prüfung vorstellungsgespräch lampenfieber">Nervosität vor einem großen Moment</button></li><li hidden><button type="button" class="more" data-k="leistung wettkampf sport abgabe">Leistung unter Druck</button></li><li hidden><button type="button" class="more" data-k="wandel veränder zukunft karriere job beruf">Mit dem Wandel Schritt halten</button></li>
+      <li><button type="button" data-k="stress druck überforder nerv angespann ruhe">Ruhe unter Stress</button></li><li><button type="button" data-k="fokus konzentr ablenk aufmerksam">Fokus</button></li><li><button type="button" data-k="gewohnheit routine aufhör anfang">Bessere Gewohnheiten</button></li><li><button type="button" data-k="selbstvertrauen selbstbewusst zweifel schüchtern unsicher">Selbstvertrauen</button></li><li><button type="button" data-k="entspann abschalt loslass erhol">Tiefe Entspannung</button></li><li><button type="button" data-k="entscheid wahl wähl feststeck">Klare Entscheidungen</button></li><li hidden><button type="button" class="more" data-k="sprech bühne präsent publikum vortrag rede">Vor Menschen sprechen</button></li><li hidden><button type="button" class="more" data-k="schlaf nacht müde">Schlafroutinen</button></li><li hidden><button type="button" class="more" data-k="nervös prüfung vorstellungsgespräch lampenfieber">Nervosität vor einem großen Moment</button></li><li hidden><button type="button" class="more" data-k="leistung wettkampf sport abgabe">Leistung unter Druck</button></li><li hidden><button type="button" class="more" data-k="wandel veränder zukunft karriere job beruf">Mit dem Wandel Schritt halten</button></li><li hidden><button type="button" class="more" data-k="künstlich chatgpt roboter ersetzt technolog">Du selbst bleiben mit KI</button></li>
     </ul>
     <p class="hint">Wähle eines, mehrere oder nimm deine eigenen Worte.</p>
   </div>
@@ -453,6 +455,15 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   </ol>
 </div><div class="wrap">
   <p class="said">Wir tauschen Probleme gegen Lösungen <br>und verbinden Ziele mit Wegen.</p>
+</div></section>
+
+<section class="tiles-bg" id="ai"><div class="wrap side">
+  <h2>Bleib du selbst, auch mit KI.</h2>
+  <div class="ai">
+  <p class="line">Die Maschinen werden schneller. Du musst es nicht.</p>
+  <p>Was aus KI wird, hast du nicht in der Hand. Üben kannst du, wohin deine Aufmerksamkeit geht, wie du dem Wandel begegnest und was du selbst entscheidest.</p>
+  <p>Nicht vertrauen, prüfen. Das gilt auch für KI und für die Geschichten, die die Angst erzählt.</p>
+  </div>
 </div></section>
 
 <section class="on-dark" id="about"><div class="wrap about">

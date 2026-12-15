@@ -339,6 +339,8 @@ section{padding:clamp(3.5rem,7vw,6rem) 0}
 .steps li:last-child{border-bottom:1px solid var(--rule)}
 .steps li::before{grid-row:1/3;font-family:var(--serif);font-weight:400;font-size:3.4rem;margin:-.35rem 0 0}
 .steps h3,.steps p{grid-column:2}.steps p{max-width:34rem}
+#ai h2{font-size:clamp(1.9rem,3.2vw,2.6rem);text-wrap:balance}
+.ai p{margin:0 0 1rem;max-width:38rem;opacity:.8}.ai .line{font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.2;opacity:1;margin-bottom:1.25rem}.ai p:last-child{margin:0}
 .said{margin:clamp(3rem,7vw,6rem) 0 0;max-width:none;font-size:clamp(1.8rem,3.7vw,3.05rem);line-height:1.1;text-indent:-.02em}
 
 .about{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:center}
@@ -391,7 +393,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   <div class="goal">
     <form id="goalform"><input id="goal" type="text" aria-label="¿Qué te gustaría lograr?" placeholder="¿Qué te gustaría lograr?" autocomplete="off"><button class="pill" type="submit">Preguntale a Andreas</button></form>
     <ul class="topics" id="topics">
-      <li><button type="button" data-k="estrés estres presión presion agobi nervi tens calma">Calma bajo estrés</button></li><li><button type="button" data-k="enfoque concentr distra atención atencion">Enfoque</button></li><li><button type="button" data-k="hábito habito rutina dejar empezar">Mejores hábitos</button></li><li><button type="button" data-k="confianza duda tímid timid insegur">Confianza</button></li><li><button type="button" data-k="relaj descans desconect soltar">Relajación profunda</button></li><li><button type="button" data-k="decisión decision decidir elegir elección indecis">Decisiones claras</button></li><li hidden><button type="button" class="more" data-k="hablar escenario presenta público publico charla">Hablar en público</button></li><li hidden><button type="button" class="more" data-k="sueño dormir noche cansad">Rutinas de sueño</button></li><li hidden><button type="button" class="more" data-k="nervios examen entrevista audición">Nervios antes de un gran momento</button></li><li hidden><button type="button" class="more" data-k="rendi compet deporte entrega">Rendir bajo presión</button></li><li hidden><button type="button" class="more" data-k="cambio futuro incertidumbre carrera trabajo">Seguir el ritmo del cambio</button></li>
+      <li><button type="button" data-k="estrés estres presión presion agobi nervi tens calma">Calma bajo estrés</button></li><li><button type="button" data-k="enfoque concentr distra atención atencion">Enfoque</button></li><li><button type="button" data-k="hábito habito rutina dejar empezar">Mejores hábitos</button></li><li><button type="button" data-k="confianza duda tímid timid insegur">Confianza</button></li><li><button type="button" data-k="relaj descans desconect soltar">Relajación profunda</button></li><li><button type="button" data-k="decisión decision decidir elegir elección indecis">Decisiones claras</button></li><li hidden><button type="button" class="more" data-k="hablar escenario presenta público publico charla">Hablar en público</button></li><li hidden><button type="button" class="more" data-k="sueño dormir noche cansad">Rutinas de sueño</button></li><li hidden><button type="button" class="more" data-k="nervios examen entrevista audición">Nervios antes de un gran momento</button></li><li hidden><button type="button" class="more" data-k="rendi compet deporte entrega">Rendir bajo presión</button></li><li hidden><button type="button" class="more" data-k="cambio futuro incertidumbre carrera trabajo">Seguir el ritmo del cambio</button></li><li hidden><button type="button" class="more" data-k="artificial chatgpt robot reemplaz tecnolog">Seguir siendo vos con la IA</button></li>
     </ul>
     <p class="hint">Elegí uno, varios o usá tus propias palabras.</p>
   </div>
@@ -453,6 +455,15 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   </ol>
 </div><div class="wrap">
   <p class="said">Vamos a cambiar problemas por soluciones <br>y a conectar metas con caminos.</p>
+</div></section>
+
+<section class="tiles-bg" id="ai"><div class="wrap side">
+  <h2>Seguí siendo vos, también con la IA.</h2>
+  <div class="ai">
+  <p class="line">Las máquinas van cada vez más rápido. Vos no tenés que hacerlo.</p>
+  <p>No controlás en qué se convierte la IA. Sí podés entrenar adónde va tu atención, cómo vivís el cambio y qué decidís por tu cuenta.</p>
+  <p>No confíes, verificá. Vale también para la IA y para las historias que cuenta el miedo.</p>
+  </div>
 </div></section>
 
 <section class="on-dark" id="about"><div class="wrap about">

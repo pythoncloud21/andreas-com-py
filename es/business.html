@@ -337,6 +337,8 @@ section{padding:clamp(3.5rem,7vw,6rem) 0}
 .steps li:last-child{border-bottom:1px solid var(--rule)}
 .steps li::before{grid-row:1/3;font-family:var(--serif);font-weight:400;font-size:3.4rem;margin:-.35rem 0 0}
 .steps h3,.steps p{grid-column:2}.steps p{max-width:34rem}
+#ai h2{font-size:clamp(1.9rem,3.2vw,2.6rem);text-wrap:balance}
+.ai p{margin:0 0 1rem;max-width:38rem;opacity:.8}.ai .line{font-family:var(--serif);font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.2;opacity:1;margin-bottom:1.25rem}.ai p:last-child{margin:0}
 .said{margin:clamp(3rem,7vw,6rem) 0 0;max-width:none;font-size:clamp(1.8rem,3.7vw,3.05rem);line-height:1.1;text-indent:-.02em}
 
 .about{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:center}
@@ -415,14 +417,14 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   <div class="head"><div><p class="kicker">Programa de cuatro semanas</p>
   <h2>Unos minutos al día.<br>Durante cuatro semanas.</h2></div>
   <p class="sub">Una lección breve por día hábil, para todo su equipo. Cada persona entra con un nombre de usuario generado, como jade-falcon-42, así la app nunca conoce su nombre.</p></div>
-  <div class="three">
-    <div><h3>Ansiedad ante la IA</h3><p>Mucha gente se preocupa por la IA: ser reemplazada, equivocarse, quedarse atrás. El programa lo toma en serio. Empieza con calma y foco, y luego muestra con claridad lo que la IA puede y no puede hacer, para que cada persona juzgue por sí misma.</p></div>
+  <div class="three" style="padding-bottom:2.5rem">
+    <div><h3>De la preocupación al criterio propio</h3><p>Ser reemplazado, equivocarse, quedarse atrás: las preocupaciones son reales. El programa empieza con calma y foco, y luego muestra con claridad lo que la IA puede y no puede hacer, para que cada persona decida por sí misma.</p></div>
     <div><h3>Su gente</h3><p>De diez a quince minutos, cuando le venga bien. Quien pierde un día lo recupera, y una entrada en su propio calendario se lo recuerda cada mañana.</p></div>
     <div><h3>Sus Recursos Humanos</h3><p>Comparten un enlace de inscripción o entregan nombres de usuario preparados. Desde ahí todo funciona solo: progreso en todo momento y, al final, un informe y un certificado por persona.</p></div>
     <div><h3>Su privacidad</h3><p>La app no guarda nombres ni direcciones de correo. Recursos Humanos ve el progreso por nombre de usuario; las respuestas solo en un informe detallado, y cada informe así queda registrado.</p></div>
     <div><h3>Estado</h3><p>En preparación. Las primeras empresas empiezan como piloto.</p></div>
   </div>
-  <p style="margin:2rem 0 0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:flex-end"><a class="pill" href="https://www.plexconcert.com/es/training/">Cómo funciona el programa ›</a><a class="pill quiet" href="https://www.plexconcert.com/es/training/learner/">Probar como participante</a><a class="pill quiet" href="https://www.plexconcert.com/es/training/hr/">Probar como RR. HH.</a></p>
+  <p style="margin:0;padding-bottom:clamp(3rem,6vw,5rem);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:flex-end"><a class="pill" href="https://www.plexconcert.com/es/training/">Cómo funciona el programa ›</a><a class="pill quiet" href="https://www.plexconcert.com/es/training/learner/">Probar como participante</a><a class="pill quiet" href="https://www.plexconcert.com/es/training/hr/">Probar como RR. HH.</a></p>
 </div></section>
 
 <section class="tiles-bg" id="formats"><div class="wrap">
@@ -481,7 +483,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
       <div class="pair"><input type="text" id="company" placeholder="Empresa" aria-label="Empresa" autocomplete="organization"><input type="text" id="size" placeholder="Tamaño del equipo" aria-label="Tamaño del equipo" inputmode="numeric"></div>
       <div class="pair"><input type="text" id="name" placeholder="Su nombre" aria-label="Su nombre" autocomplete="name"><input type="text" id="reach" placeholder="Correo o teléfono" aria-label="Correo o teléfono" autocomplete="email"></div>
       <input type="text" id="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <fieldset class="chips" id="formats" aria-label="Le interesa"><label><input type="checkbox" value="Taller"><span>Taller</span></label><label><input type="checkbox" value="Coaching"><span>Coaching</span></label><label><input type="checkbox" value="Programa"><span>Programa</span></label><label><input type="checkbox" value="Ansiedad ante la IA"><span>Ansiedad ante la IA</span></label><label><input type="checkbox" value="Todavía no sé"><span>Todavía no sé</span></label></fieldset>
+      <fieldset class="chips" id="formats" aria-label="Le interesa"><label><input type="checkbox" value="Taller"><span>Taller</span></label><label><input type="checkbox" value="Coaching"><span>Coaching</span></label><label><input type="checkbox" value="Programa"><span>Programa</span></label><label><input type="checkbox" value="Confianza con la IA"><span>Confianza con la IA</span></label><label><input type="checkbox" value="Todavía no sé"><span>Todavía no sé</span></label></fieldset>
       <textarea rows="4" id="message" placeholder="¿Qué está pasando en su equipo y qué le gustaría cambiar?" aria-label="¿Qué está pasando en su equipo y qué le gustaría cambiar?"></textarea>
       <button class="pill" type="button" id="send">Enviar solicitud</button>
       <p class="hint" id="sendnote" role="status" aria-live="polite" hidden></p>
