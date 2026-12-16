@@ -388,7 +388,10 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 .words h2{margin-bottom:1.25rem}#about .about{align-items:start}
 @media(min-width:821px){#about .about{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}#about .portrait{order:2}}
 .about.about .words p{opacity:1;color:#2b4159}
-.whisper{text-wrap:balance;margin:1.9rem 0 2rem;max-width:34rem;font:400 clamp(1.45rem,2.3vw,1.9rem)/1.28 var(--serif);color:var(--navy);text-indent:-.4em}
+/* the three quotes: one calm band each, same lettering, so they work as pauses between sections (owner, 2026-12-16) */
+section.pause{background:var(--ice);color:var(--ink);text-align:center;padding:clamp(5rem,11vw,9rem) 0}
+.pause blockquote,.pause .said{margin:0 auto;max-width:23em;font:400 clamp(1.55rem,3vw,2.4rem)/1.32 var(--serif);letter-spacing:-.015em;text-indent:0;text-wrap:balance;color:var(--navy)}
+.pause .stars{margin:0 0 1.4rem;font-size:1.15rem;letter-spacing:.2em;color:var(--orange)}.pause .by{margin:1.6rem 0 0;font-size:.95rem}.pause .by span{opacity:.75}.pause .by a{white-space:nowrap}
 .words p{font-size:1.15rem;max-width:40rem;margin:0 0 1.1rem;color:#2b4159}
 #sessions+#ai{background:var(--ice)}
 
@@ -453,13 +456,17 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   <div class="portrait"><div style="position:relative;display:block;width:100%;height:100%"><video class="photo" src="../img/about-andreas.mp4" poster="../img/about-andreas.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Andreas, sonriendo" style="width:100%;height:100%;object-fit:cover;display:block"></video><span style="position:absolute;inset:0;pointer-events:none;display:flex;align-items:flex-end;padding:1rem;background:linear-gradient(180deg,transparent 60%,rgba(6,24,43,.75))"><span style="display:flex;align-items:center;gap:.6rem;color:#fff;font-size:.95rem;font-weight:650">Próximamente en YouTube</span></span></div></div>
   <div class="words">
     <h2>Soy Andreas.</h2>
-    <p>Siempre me costó ver a alguien pasarla mal y seguir de largo, así que me hice paramédico, y en 20 años aprendí a mantener la calma cuando todo alrededor se agita. Hoy uso el coaching y la hipnosis para ayudar a las personas a descubrir qué quieren y dónde se ponen trabas a sí mismas. Ya hay en vos más de lo que quizás pensás: vos elegís el rumbo, y yo te apoyo con calma y toda mi atención para que encuentres las respuestas en vos. Y desde ahora, tu camino puede ser fácil.</p>
-    <p>Muchas personas confiaron en mí en algunos de sus momentos más difíciles: en 20 años como paramédico y en 15 años de trabajo terapéutico. Sé cuánto puede significar que alguien se quede, escuche y no juzgue. Así quiero encontrarme también con vos.</p>
+    <p>Siempre me costó ver a alguien pasarla mal y seguir de largo, así que me hice paramédico, y en 20 años aprendí a mantener la calma cuando todo alrededor se agita. Hoy uso el coaching y la hipnosis para ayudar a las personas a descubrir qué quieren y dónde se ponen trabas a sí mismas.</p>
     <p>¿Por qué PlebCoach? “Plebs” es como se llama a sí misma la gente común de la comunidad Bitcoin. Soy parte de ella: un coach de igual a igual. No hace falta que sepas nada de Bitcoin.</p>
-    <blockquote class="whisper">«Hay quienes saben enseguida qué los trajo hasta acá. Otros lo notan mientras leen. Y algunos, recién después, cuando todo queda en silencio.»</blockquote>
+    <p>Ya hay en vos más de lo que quizás pensás: vos elegís el rumbo, y yo te apoyo con calma y toda mi atención para que encuentres las respuestas en vos. Y desde ahora, tu camino puede ser fácil.</p>
+    <p>Muchas personas confiaron en mí en algunos de sus momentos más difíciles: en 20 años como paramédico y en 15 años de trabajo terapéutico. Sé cuánto puede significar que alguien se quede, escuche y no juzgue. Así quiero encontrarme también con vos.</p>
     <a class="film off" href="#"><i></i><div><b>El documental</b><span>[Título de la película], desde diciembre de 2026</span></div></a>
     <p style="margin:1.5rem 0 0;opacity:1"><a class="pill" href="../es/media.html">Más sobre mí ›</a></p>
   </div>
+</div></section>
+
+<section class="pause"><div class="wrap">
+  <blockquote class="whisper">«Hay quienes saben enseguida qué los trajo hasta acá. Otros lo notan mientras leen. Y algunos, recién después, cuando todo queda en silencio.»</blockquote>
 </div></section>
 
 <section class="tiles-bg" id="sessions"><div class="wrap">
@@ -488,11 +495,9 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
     <li><h3>Tu sesión</h3><p>Nos saludamos, te acomodás a tu ritmo, hacemos el trabajo, volvés.</p></li>
     <li><h3>Lo que te llevás</h3><p>Cerramos viendo qué te llevás y qué querés hacer después.</p></li>
   </ol>
-</div><div class="wrap">
-  <p class="said">Vamos a cambiar problemas por soluciones <br>y a conectar metas con caminos.</p>
 </div></section>
 
-<section style="background:#e8f4f9;color:#0b2540;text-align:center;padding:clamp(2.5rem,5vw,4rem) 0" id="voices"><div class="wrap"><p style="color:#f6861f;font-size:1.3rem;letter-spacing:.15em;margin:0 0 .8rem" aria-hidden="true">★★★★★</p><blockquote style="margin:0 auto;max-width:42rem;font-family:Newsreader,Georgia,serif;font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.35">«Desde el primer minuto me sentí en las mejores manos. […] Un gran asesoramiento y un apoyo que no olvidaré»</blockquote><p style="margin:1rem 0 0;font-size:.95rem"><span style="opacity:.7">A. Fo. · Reseña de Google, neacos · traducido</span> &nbsp; <a class="more" href="media.html#voices">Más opiniones ›</a></p></div></section>
+<section class="pause" id="voices"><div class="wrap"><p class="stars" aria-hidden="true">★★★★★</p><blockquote>«Desde el primer minuto me sentí en las mejores manos. […] Un gran asesoramiento y un apoyo que no olvidaré»</blockquote><p class="by"><span>A. Fo. · Reseña de Google, neacos · traducido</span> &nbsp; <a class="more" href="media.html#voices">Más opiniones ›</a></p></div></section>
 <section class="price" id="price"><div class="wrap split">
   <div><p class="kicker">Una sesión, 60 minutos</p>
   <p class="amount">$159</p></div>
@@ -562,6 +567,10 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
     <details><summary>¿Y si necesito cancelar o reprogramar?</summary><p>Hasta 7 días antes de la sesión, es gratis. Entre 7 días y 48 horas antes, se cobra la mitad del precio. Dentro de las 48 horas, o si no venís, se cobra el precio completo. Vale tanto para cancelar como para cambiar el horario.</p></details>
   </div>
   </div>
+</div></section>
+
+<section class="pause"><div class="wrap">
+  <p class="said">Vamos a cambiar problemas por soluciones <br>y a conectar metas con caminos.</p>
 </div></section>
 
 <section class="on-dark" id="contact"><div class="wrap">

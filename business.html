@@ -386,7 +386,10 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 .words h2{margin-bottom:1.25rem}#about .about{align-items:start}
 @media(min-width:821px){#about .about{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}#about .portrait{order:2}}
 .about.about .words p{opacity:1;color:#2b4159}
-.whisper{text-wrap:balance;margin:1.9rem 0 2rem;max-width:34rem;font:400 clamp(1.45rem,2.3vw,1.9rem)/1.28 var(--serif);color:var(--navy);text-indent:-.4em}
+/* the three quotes: one calm band each, same lettering, so they work as pauses between sections (owner, 2026-12-16) */
+section.pause{background:var(--ice);color:var(--ink);text-align:center;padding:clamp(5rem,11vw,9rem) 0}
+.pause blockquote,.pause .said{margin:0 auto;max-width:23em;font:400 clamp(1.55rem,3vw,2.4rem)/1.32 var(--serif);letter-spacing:-.015em;text-indent:0;text-wrap:balance;color:var(--navy)}
+.pause .stars{margin:0 0 1.4rem;font-size:1.15rem;letter-spacing:.2em;color:var(--orange)}.pause .by{margin:1.6rem 0 0;font-size:.95rem}.pause .by span{opacity:.75}.pause .by a{white-space:nowrap}
 .words p{font-size:1.15rem;max-width:40rem;margin:0 0 1.1rem;color:#2b4159}
 #sessions+#ai{background:var(--ice)}
 

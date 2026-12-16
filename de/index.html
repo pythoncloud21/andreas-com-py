@@ -388,7 +388,10 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 .words h2{margin-bottom:1.25rem}#about .about{align-items:start}
 @media(min-width:821px){#about .about{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}#about .portrait{order:2}}
 .about.about .words p{opacity:1;color:#2b4159}
-.whisper{text-wrap:balance;margin:1.9rem 0 2rem;max-width:34rem;font:400 clamp(1.45rem,2.3vw,1.9rem)/1.28 var(--serif);color:var(--navy);text-indent:-.4em}
+/* the three quotes: one calm band each, same lettering, so they work as pauses between sections (owner, 2026-12-16) */
+section.pause{background:var(--ice);color:var(--ink);text-align:center;padding:clamp(5rem,11vw,9rem) 0}
+.pause blockquote,.pause .said{margin:0 auto;max-width:23em;font:400 clamp(1.55rem,3vw,2.4rem)/1.32 var(--serif);letter-spacing:-.015em;text-indent:0;text-wrap:balance;color:var(--navy)}
+.pause .stars{margin:0 0 1.4rem;font-size:1.15rem;letter-spacing:.2em;color:var(--orange)}.pause .by{margin:1.6rem 0 0;font-size:.95rem}.pause .by span{opacity:.75}.pause .by a{white-space:nowrap}
 .words p{font-size:1.15rem;max-width:40rem;margin:0 0 1.1rem;color:#2b4159}
 #sessions+#ai{background:var(--ice)}
 
@@ -453,13 +456,17 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   <div class="portrait"><div style="position:relative;display:block;width:100%;height:100%"><video class="photo" src="../img/about-andreas.mp4" poster="../img/about-andreas.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Andreas, lächelnd" style="width:100%;height:100%;object-fit:cover;display:block"></video><span style="position:absolute;inset:0;pointer-events:none;display:flex;align-items:flex-end;padding:1rem;background:linear-gradient(180deg,transparent 60%,rgba(6,24,43,.75))"><span style="display:flex;align-items:center;gap:.6rem;color:#fff;font-size:.95rem;font-weight:650">Bald auf YouTube</span></span></div></div>
   <div class="words">
     <h2>Ich bin Andreas.</h2>
-    <p>Mir fiel es schon immer schwer, einfach weiterzugehen, wenn es jemandem nicht gut geht. Deshalb ging ich in den Rettungsdienst und habe in 20 Jahren gelernt, ruhig zu bleiben, wenn es um mich herum nicht ruhig ist. Heute helfe ich Menschen mit Coaching und Hypnose, herauszufinden, was sie wollen und wo sie sich selbst im Weg stehen. In dir steckt schon mehr, als du vielleicht denkst: Du bestimmst die Richtung, und ich unterstütze dich mit Ruhe und voller Aufmerksamkeit dabei, die Antworten in dir zu finden. Und ab jetzt darf dein Weg leicht sein.</p>
-    <p>Menschen haben mir in einigen ihrer schwersten Momente vertraut: in 20 Jahren im Rettungsdienst und in 15 Jahren therapeutischer Arbeit. Ich weiß, wie viel es bedeuten kann, wenn jemand dableibt, zuhört und nicht urteilt. So möchte ich auch dir begegnen.</p>
+    <p>Mir fiel es schon immer schwer, einfach weiterzugehen, wenn es jemandem nicht gut geht. Deshalb ging ich in den Rettungsdienst und habe in 20 Jahren gelernt, ruhig zu bleiben, wenn es um mich herum nicht ruhig ist. Heute helfe ich Menschen mit Coaching und Hypnose, herauszufinden, was sie wollen und wo sie sich selbst im Weg stehen.</p>
     <p>Warum PlebCoach? „Plebs“ nennen sich in der Bitcoin-Community die ganz normalen Leute. Ich gehöre dazu: ein Coach auf Augenhöhe. Über Bitcoin musst du nichts wissen.</p>
-    <blockquote class="whisper">„Manche wissen sofort, was sie hierher geführt hat. Andere merken es beim Lesen. Und manche erst später, wenn es still geworden ist.“</blockquote>
+    <p>In dir steckt schon mehr, als du vielleicht denkst: Du bestimmst die Richtung, und ich unterstütze dich mit Ruhe und voller Aufmerksamkeit dabei, die Antworten in dir zu finden. Und ab jetzt darf dein Weg leicht sein.</p>
+    <p>Menschen haben mir in einigen ihrer schwersten Momente vertraut: in 20 Jahren im Rettungsdienst und in 15 Jahren therapeutischer Arbeit. Ich weiß, wie viel es bedeuten kann, wenn jemand dableibt, zuhört und nicht urteilt. So möchte ich auch dir begegnen.</p>
     <a class="film off" href="#"><i></i><div><b>Der Dokumentarfilm</b><span>[Titel des Films], ab Dezember 2026</span></div></a>
     <p style="margin:1.5rem 0 0;opacity:1"><a class="pill" href="../de/media.html">Mehr über mich ›</a></p>
   </div>
+</div></section>
+
+<section class="pause"><div class="wrap">
+  <blockquote class="whisper">„Manche wissen sofort, was sie hierher geführt hat. Andere merken es beim Lesen. Und manche erst später, wenn es still geworden ist.“</blockquote>
 </div></section>
 
 <section class="tiles-bg" id="sessions"><div class="wrap">
@@ -488,11 +495,9 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
     <li><h3>Deine Sitzung</h3><p>Wir begrüßen uns, du kommst in deinem Tempo an, wir arbeiten, du kommst zurück.</p></li>
     <li><h3>Was du mitnimmst</h3><p>Zum Schluss schauen wir, was du mitnimmst und was du als Nächstes tun möchtest.</p></li>
   </ol>
-</div><div class="wrap">
-  <p class="said">Wir tauschen Probleme gegen Lösungen <br>und verbinden Ziele mit Wegen.</p>
 </div></section>
 
-<section style="background:#e8f4f9;color:#0b2540;text-align:center;padding:clamp(2.5rem,5vw,4rem) 0" id="voices"><div class="wrap"><p style="color:#f6861f;font-size:1.3rem;letter-spacing:.15em;margin:0 0 .8rem" aria-hidden="true">★★★★★</p><blockquote style="margin:0 auto;max-width:42rem;font-family:Newsreader,Georgia,serif;font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.35">„Ab der ersten Minute habe ich mich bestens aufgehoben gefühlt. […] Tolle Beratung und eine Unterstützung für mich, die ich nicht vergessen werde.“</blockquote><p style="margin:1rem 0 0;font-size:.95rem"><span style="opacity:.7">A. Fo. · Google-Rezension, neacos</span> &nbsp; <a class="more" href="media.html#voices">Mehr Stimmen ›</a></p></div></section>
+<section class="pause" id="voices"><div class="wrap"><p class="stars" aria-hidden="true">★★★★★</p><blockquote>„Ab der ersten Minute habe ich mich bestens aufgehoben gefühlt. […] Tolle Beratung und eine Unterstützung für mich, die ich nicht vergessen werde.“</blockquote><p class="by"><span>A. Fo. · Google-Rezension, neacos</span> &nbsp; <a class="more" href="media.html#voices">Mehr Stimmen ›</a></p></div></section>
 <section class="price" id="price"><div class="wrap split">
   <div><p class="kicker">Eine Sitzung, 60 Minuten</p>
   <p class="amount">149 €</p></div>
@@ -562,6 +567,10 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
     <details><summary>Was ist, wenn ich absagen oder verschieben muss?</summary><p>Bis 7 Tage vor der Sitzung ist es kostenlos. Von 7 Tagen bis 48 Stunden vorher fällt die Hälfte des Preises an. Innerhalb von 48 Stunden, oder wenn du nicht kommst, ist es der volle Preis. Das gilt für das Absagen genauso wie für das Verschieben.</p></details>
   </div>
   </div>
+</div></section>
+
+<section class="pause"><div class="wrap">
+  <p class="said">Wir tauschen Probleme gegen Lösungen <br>und verbinden Ziele mit Wegen.</p>
 </div></section>
 
 <section class="on-dark" id="contact"><div class="wrap">
