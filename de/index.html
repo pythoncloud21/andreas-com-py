@@ -364,16 +364,15 @@ section{padding:clamp(3.5rem,7vw,6rem) 0}
 .signoff b{font-family:var(--serif);font-weight:500}
 footer nav{justify-content:flex-start;margin-left:-.75rem}
 
-/* start page since 2026-12-16 (proposal A): the person and the invitation share the first screen */
-.start{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);padding:0;min-height:min(48rem,calc(100vh - 3.5rem))}
-.start .say{display:flex;align-items:center;padding:2.5rem clamp(1.5rem,3vw,3rem) 2.5rem max(var(--pad),calc((100%*12/7 - 68rem)/2 + var(--pad)))}.start .say>div{width:100%}
-.start h1{font-size:clamp(2.6rem,4.4vw,4.6rem);line-height:1}.start .sub{margin-top:1rem;font-size:1.1rem}.start .motto{margin:.6rem 0 0;font-size:1.25rem}
-.start .goal{margin:2rem 0 0;max-width:none}.start .ask{font-size:clamp(1.7rem,2.5vw,2.2rem);line-height:1.1}
+/* start page since 2026-12-16 (owner): slogan across, invitation left, the facts right; the portrait stands at About */
+.start{padding:clamp(2.75rem,5.5vw,4.75rem) 0 clamp(2.5rem,4.5vw,3.75rem)}
+.start h1{font-size:clamp(2.6rem,7vw,6rem);line-height:.98}.start .motto{margin:.7rem 0 0;font-size:1.35rem}
+.start .open{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);column-gap:clamp(2.5rem,7vw,6rem);align-items:start;margin-top:clamp(2rem,4vw,3rem)}
+.start .sub{text-wrap:balance;margin:1.1rem 0 0;max-width:44rem;font-size:clamp(1.15rem,1.9vw,1.5rem)}
+.start .goal{margin:0;max-width:none}.start .ask{font-size:clamp(1.7rem,2.7vw,2.3rem);line-height:1.1}
 .start .then{margin:.6rem 0 1.25rem;max-width:34rem;color:#2b4159}
-.start .portrait{position:relative;aspect-ratio:auto;border-radius:0;background:var(--night)}.start .portrait>*{position:absolute!important;inset:0}.start .portrait video{object-position:50% 25%}
-.strip{background:var(--ink);color:#fff}.strip .facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:1rem 2rem;margin:0;padding:1.4rem 0}
-.strip .facts div,.strip .facts div:last-child{display:block;border:0;padding:0}.strip .facts dd{text-align:left;font-size:1.1rem}.strip .facts dt,.strip .facts dd small{opacity:.75}
-.words{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(2rem,5vw,5rem)}.words>*{grid-column:2}.words h2{grid-column:1;grid-row:1/4}
+.words h2{margin-bottom:1.25rem}#about .about{align-items:start}.about.about .words p{opacity:1;color:#2b4159}
+.whisper{text-wrap:balance;margin:1.9rem 0 2rem;max-width:34rem;font:400 clamp(1.45rem,2.3vw,1.9rem)/1.28 var(--serif);color:var(--navy);text-indent:-.4em}
 .words p{font-size:1.15rem;max-width:40rem;margin:0 0 1.1rem;color:#2b4159}
 #ai+.price{background:var(--ice)}
 #technology+#contact{background:var(--navy)}
@@ -387,9 +386,8 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   .goal input{text-align:left}
   .said br{display:none}
   .facts{margin-top:.5rem}
-  .start{grid-template-columns:minmax(0,1fr);min-height:0}.start .portrait{order:-1;height:15.5rem;max-width:none}.start .portrait video{object-position:50% 22%}.start .say{padding:1.2rem var(--pad) 2rem}
-  .start .motto{font-size:1.08rem;margin-top:.4rem}.start .goal{margin-top:1.1rem}.start .sub{margin-top:.8rem;font-size:1rem}.start .then{margin-bottom:1rem}
-  .strip .facts{grid-template-columns:1fr 1fr}.words{display:block}.words h2{margin-bottom:1.25rem}
+  .start{padding:1.75rem 0 2rem}.start .motto{font-size:1.08rem;margin-top:.4rem}.start .open{display:block;margin-top:1.1rem}.start .then{margin-bottom:1rem}
+
 }
 
 .mnav{display:none;position:relative}
@@ -410,9 +408,11 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 <details class="mnav"><summary>Menü</summary><div><a href="../de/media.html">Videos &amp; Podcasts</a><a href="../de/business.html">Für Unternehmen</a><a href="#about">Über mich</a><a href="#sessions">Sitzungen</a><a href="#how">So läuft es ab</a><a href="#price">Preis</a><a href="#questions">Fragen</a><a href="#technology">Technologie</a><a href="#contact">Kontakt</a></div></details></div></header>
 
 <main id="top">
-<div class="hero start"><div class="say"><div>
+<div class="hero start"><div class="wrap">
   <h1><b>Unlock</b> your mind.<br><b>Own</b> your path.</h1>
   <p class="motto">Befreie deinen Geist. Geh deinen Weg.</p>
+  <p class="sub">Hypnose und Coaching für Menschen, die ihre eigenen Antworten finden möchten.</p>
+  <div class="open">
   <div class="goal">
     <h2 class="ask">Was möchtest du erreichen?</h2>
     <p class="then">Vielleicht kannst du dir vorstellen, dass es schon gelungen ist: Was wäre dann möglich? Ich antworte persönlich, innerhalb von 24 Stunden.</p>
@@ -421,23 +421,24 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
       <li><button type="button" data-k="stress druck überforder nerv angespann ruhe">Ruhe unter Stress</button></li><li><button type="button" data-k="fokus konzentr ablenk aufmerksam">Fokus</button></li><li><button type="button" data-k="gewohnheit routine aufhör anfang">Bessere Gewohnheiten</button></li><li><button type="button" data-k="selbstvertrauen selbstbewusst zweifel schüchtern unsicher">Selbstvertrauen</button></li><li><button type="button" data-k="entspann abschalt loslass erhol">Tiefe Entspannung</button></li><li><button type="button" data-k="entscheid wahl wähl feststeck">Klare Entscheidungen</button></li><li hidden><button type="button" class="more" data-k="sprech bühne präsent publikum vortrag rede">Vor Menschen sprechen</button></li><li hidden><button type="button" class="more" data-k="schlaf nacht müde">Schlafroutinen</button></li><li hidden><button type="button" class="more" data-k="nervös prüfung vorstellungsgespräch lampenfieber">Nervosität vor einem großen Moment</button></li><li hidden><button type="button" class="more" data-k="leistung wettkampf sport abgabe">Leistung unter Druck</button></li><li hidden><button type="button" class="more" data-k="wandel veränder zukunft karriere job beruf">Mit dem Wandel Schritt halten</button></li><li hidden><button type="button" class="more" data-k="künstlich chatgpt roboter ersetzt technolog">Du selbst bleiben mit KI</button></li>
     </ul>
     <p class="hint">Du kannst eines oder mehrere wählen oder deine eigenen Worte nehmen.</p>
-  </div>
   <p style="margin:1.1rem 0 0"><a class="pill quiet sm" href="../de/business.html">Für Unternehmen ›</a></p>
-  </div></div>
-  <div class="portrait"><div style="position:relative;display:block;width:100%;height:100%"><video class="photo" src="../img/about-andreas.mp4" poster="../img/about-andreas.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Andreas, lächelnd" style="width:100%;height:100%;object-fit:cover;display:block"></video><span style="position:absolute;inset:0;pointer-events:none;display:flex;align-items:flex-end;padding:1rem;background:linear-gradient(180deg,transparent 60%,rgba(6,24,43,.75))"><span style="display:flex;align-items:center;gap:.6rem;color:#fff;font-size:.95rem;font-weight:650">Bald auf YouTube</span></span></div></div>
-</div>
-<div class="strip"><div class="wrap"><dl class="facts">
+  </div>
+  <dl class="facts">
     <div><dt>Sitzung</dt><dd>60 Minuten</dd></div>
     <div><dt>Wo</dt><dd>Online oder persönlich</dd></div>
     <div><dt>Sprachen</dt><dd>Deutsch oder Englisch<small>Spanisch folgt bald</small></dd></div>
     <div><dt>Preis</dt><dd>149 €</dd></div>
-  </dl></div></div>
+  </dl>
+  </div>
+</div></div>
 
-<section id="about"><div class="wrap">
+<section id="about"><div class="wrap about">
+  <div class="portrait"><div style="position:relative;display:block;width:100%;height:100%"><video class="photo" src="../img/about-andreas.mp4" poster="../img/about-andreas.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Andreas, lächelnd" style="width:100%;height:100%;object-fit:cover;display:block"></video><span style="position:absolute;inset:0;pointer-events:none;display:flex;align-items:flex-end;padding:1rem;background:linear-gradient(180deg,transparent 60%,rgba(6,24,43,.75))"><span style="display:flex;align-items:center;gap:.6rem;color:#fff;font-size:.95rem;font-weight:650">Bald auf YouTube</span></span></div></div>
   <div class="words">
     <h2>Ich bin Andreas.</h2>
     <p>Mir fiel es schon immer schwer, einfach weiterzugehen, wenn es jemandem nicht gut geht. Deshalb ging ich in den Rettungsdienst und habe in 20 Jahren gelernt, ruhig zu bleiben, wenn es um mich herum nicht ruhig ist. Heute helfe ich Menschen mit Coaching und Hypnose, herauszufinden, was sie wollen und wo sie sich selbst im Weg stehen. In dir steckt schon mehr, als du vielleicht denkst: Du bestimmst die Richtung, und ich unterstütze dich mit Ruhe und voller Aufmerksamkeit dabei, die Antworten in dir zu finden. Und ab jetzt darf dein Weg leicht sein.</p>
     <p>Menschen haben mir in einigen ihrer schwersten Momente vertraut: in 20 Jahren im Rettungsdienst und in 15 Jahren therapeutischer Arbeit. Ich weiß, wie viel es bedeuten kann, wenn jemand dableibt, zuhört und nicht urteilt. So möchte ich auch dir begegnen.</p>
+    <blockquote class="whisper">„Manchmal ist ein erster Schritt so leise, dass du ihn erst bemerkst, wenn du ihn schon gegangen bist.“</blockquote>
     <a class="film off" href="#"><i></i><div><b>Der Dokumentarfilm</b><span>[Titel des Films], ab Dezember 2026</span></div></a>
     <p style="margin:1.5rem 0 0;opacity:1"><a class="pill" href="../de/media.html">Mehr über mich ›</a></p>
   </div>
