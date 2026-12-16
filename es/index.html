@@ -367,7 +367,16 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
 /* start page since 2026-12-16 (owner): slogan across, then the invitation; the portrait stands at About */
 .start{padding:clamp(2.75rem,5.5vw,4.75rem) 0 clamp(2.5rem,4.5vw,3.75rem)}
 .start h1{font-size:clamp(2.6rem,7vw,6rem);line-height:.98}.start .motto{margin:.7rem 0 0;font-size:1.35rem}
-.start .open{max-width:40rem;margin-top:clamp(2rem,4vw,3rem)}
+.start .open{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(2.5rem,6vw,5rem);align-items:start;margin-top:clamp(2rem,4vw,3rem)}
+.first{background:#fff;border-radius:1.25rem;padding:1.4rem 1.4rem 1.2rem}
+.start .first h2{font-family:inherit;font-size:1.1rem;font-weight:600;line-height:1.3;letter-spacing:-.01em;margin:0 0 1rem}
+@media(min-width:821px){.start .first{margin-top:-7.5rem}}
+.first details{margin:0 0 .6rem}
+.first summary{list-style:none;cursor:pointer;width:fit-content;max-width:100%;padding:.6rem 1rem;border-radius:1.1rem;border:1px solid var(--rule);font-size:.97rem;font-weight:600;line-height:1.35}
+.first summary::-webkit-details-marker{display:none}.first summary:hover{background:var(--mist)}
+.first details[open] summary{margin-left:auto;background:var(--navy);border-color:var(--navy);color:#fff;border-bottom-right-radius:.3rem}
+.first details p{margin:.5rem 1.5rem 1rem 0;padding:.75rem 1rem;border-radius:1.1rem;border-bottom-left-radius:.3rem;background:var(--ice);color:#2b4159;font-size:.97rem;line-height:1.5;opacity:1}
+.first .other{display:inline-block;margin-top:.5rem;font-size:.95rem;font-weight:600;color:var(--navy)}
 .start .sub{text-wrap:balance;margin:1.1rem 0 0;max-width:44rem;font-size:clamp(1.15rem,1.9vw,1.5rem)}
 .sense{display:inline-grid;vertical-align:baseline}.sense>i,.sense::before,.sense::after{grid-area:1/1;font-style:normal}
 .sense::before{content:attr(data-b);content:attr(data-b)/"";opacity:0}.sense::after{content:attr(data-c);content:attr(data-c)/"";opacity:0}
@@ -391,7 +400,7 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
   .goal input{text-align:left}
   .said br{display:none}
   .facts{margin-top:.5rem}
-  .start{padding:1.75rem 0 2rem}.start .motto{font-size:1.08rem;margin-top:.4rem}.start .open{margin-top:1.1rem}.start .then{margin-bottom:1rem}
+  .start{padding:1.75rem 0 2rem}.start .motto{font-size:1.08rem;margin-top:.4rem}.start .open{display:block;margin-top:1.1rem}.first{margin-top:1.75rem;padding:1.2rem 1.1rem}.start .then{margin-bottom:1rem}
 
 }
 
@@ -429,6 +438,13 @@ footer nav{justify-content:flex-start;margin-left:-.75rem}
     <p class="hint">Podés elegir uno o varios, o usar tus propias palabras.</p>
   <p style="margin:1.1rem 0 0"><a class="pill quiet sm" href="../es/business.html">Para empresas ›</a></p>
   </div>
+  <aside class="first" aria-label="Lo que otros preguntan antes">
+    <h2>Lo que otros preguntan antes</h2>
+    <details name="first" open><summary>¿Cualquiera puede ser hipnotizado?</summary><p>La mayoría sí, algunas personas con más facilidad que otras, y con la práctica se vuelve más fácil. Esta técnica trabaja con tu voluntad. Podés participar activamente o simplemente dejarte guiar. Si resulta que no es para vos, seguimos con coaching.</p></details>
+    <details name="first"><summary>¿La hipnosis funciona online?</summary><p>Sí. La hipnosis depende de tu atención y de mi voz, no de compartir una habitación. Necesitás un lugar tranquilo donde nadie te moleste, una conexión estable y, mejor aún, auriculares. Podés sentarte, estar de pie o acostarte, como te resulte más cómodo.</p></details>
+    <details name="first"><summary>¿Voy a perder el control?</summary><p>No. No te dormís. Escuchás todo y podés parar en cualquier momento. Podés moverte, hablar o abrir los ojos cuando quieras.</p></details>
+    <a class="other" href="#contact">¿Otra cosa? Escribime ›</a>
+  </aside>
   </div>
 </div></div>
 
