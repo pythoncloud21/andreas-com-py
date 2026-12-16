@@ -285,6 +285,13 @@ footer nav a:hover{text-decoration:underline}
 .way p b{font-weight:650;opacity:1}
 .way .go{display:inline-block;margin-top:.8rem;font-weight:600;color:var(--navy);text-decoration:none}
 .way .go:hover{text-decoration:underline}
+
+.mnav{display:none;position:relative}
+.mnav summary{list-style:none;cursor:pointer;font-weight:650;font-size:.9rem;padding:.7rem .5rem;border-radius:.5rem}.mnav summary::-webkit-details-marker{display:none}
+.mnav[open] summary{background:rgba(11,37,64,.07)}
+.mnav div{position:absolute;right:0;top:calc(100% + .4rem);width:15rem;max-height:calc(100vh - 9rem);overflow:auto;background:#fff;color:var(--ink);border:1px solid rgba(11,37,64,.12);border-radius:.8rem;padding:.4rem;box-shadow:0 12px 32px rgba(6,24,43,.14)}
+.mnav a{display:block;padding:.65rem .8rem;text-decoration:none;border-radius:.5rem}.mnav a:hover{background:var(--mist)}
+@media(max-width:1120px){.mnav{display:block}}
 </style>
 </head>
 <body>
@@ -293,7 +300,7 @@ footer nav a:hover{text-decoration:underline}
   <nav><a href="../de/media.html">Videos &amp; Podcasts</a><a href="../de/#technology">Technologie</a><a href="../de/#sessions">Sitzungen</a><a href="../de/#about">Über mich</a><a href="../de/#questions">Fragen</a><a href="../de/#contact">Kontakt</a></nav>
   <details class="langs" data-lang="de"><summary aria-label="Sprache"><i class="s-en"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#012169"/><path d="M0 0L60 42M60 0L0 42" stroke="#fff" stroke-width="8" fill="none"/><path d="M0 0L60 42M60 0L0 42" stroke="#C8102E" stroke-width="3" fill="none"/><path d="M30 0V42M0 21H60" stroke="#fff" stroke-width="14" fill="none"/><path d="M30 0V42M0 21H60" stroke="#C8102E" stroke-width="8" fill="none"/></svg><span>EN</span></i><i class="s-de"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="14" fill="#000"/><rect y="14" width="60" height="14" fill="#DD0000"/><rect y="28" width="60" height="14" fill="#FFCE00"/></svg><span>DE</span></i><i class="s-es"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#AA151B"/><rect y="10.5" width="60" height="21" fill="#F1BF00"/></svg><span>ES</span></i><svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="menu"><a href="../privacy.html" hreflang="en" lang="en"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#012169"/><path d="M0 0L60 42M60 0L0 42" stroke="#fff" stroke-width="8" fill="none"/><path d="M0 0L60 42M60 0L0 42" stroke="#C8102E" stroke-width="3" fill="none"/><path d="M30 0V42M0 21H60" stroke="#fff" stroke-width="14" fill="none"/><path d="M30 0V42M0 21H60" stroke="#C8102E" stroke-width="8" fill="none"/></svg><span>English</span></a><a href="../de/privacy.html" hreflang="de" lang="de"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="14" fill="#000"/><rect y="14" width="60" height="14" fill="#DD0000"/><rect y="28" width="60" height="14" fill="#FFCE00"/></svg><span>Deutsch</span></a><a href="../es/privacy.html" hreflang="es" lang="es"><svg viewBox="0 0 60 42" aria-hidden="true"><rect width="60" height="42" fill="#AA151B"/><rect y="10.5" width="60" height="21" fill="#F1BF00"/></svg><span>Español</span></a></div></details>
   <a class="pill sm" href="../de/#contact">Deine Frage</a>
-</div></header>
+<details class="mnav"><summary>Menü</summary><div><a href="../de/media.html">Videos &amp; Podcasts</a><a href="../de/#technology">Technologie</a><a href="../de/#sessions">Sitzungen</a><a href="../de/#about">Über mich</a><a href="../de/#questions">Fragen</a><a href="../de/#contact">Kontakt</a></div></details></div></header>
 <main id="top"><div class="page"><div class="wrap">
   <h1>Kontaktwege und Datenschutz.</h1>
   <p class="sub">Wie du mich erreichst, was jeder Weg schützt und was nicht. Du kannst den nehmen, der zu dir passt.</p>
@@ -326,6 +333,7 @@ footer nav a:hover{text-decoration:underline}
 </div></footer>
 <div class="dock"><a class="pill" href="../de/#contact">Deine Frage</a></div>
 <script>(function(){var d=document.querySelector("details.langs");if(!d)return;document.addEventListener("click",function(e){if(!d.contains(e.target))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.open=false})})();</script>
+<script>(function(){var d=document.querySelector(".mnav");document.addEventListener("click",function(e){if(!d.contains(e.target)||e.target.closest(".mnav a"))d.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape")d.open=false})})();</script>
 <script>(function(){[].forEach.call(document.querySelectorAll("details.langs a[hreflang]"),function(a){a.addEventListener("click",function(){try{localStorage.setItem("lang",a.getAttribute("hreflang"))}catch(e){}})})})();</script>
 </body>
 </html>
