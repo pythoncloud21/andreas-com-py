@@ -177,7 +177,7 @@ section{padding:clamp(4.5rem,10vw,8.5rem) 0}
 .prompt{display:flex;gap:1rem;background:#fff;border-radius:1.25rem;padding:.9rem .9rem .9rem 1.25rem;text-align:left;align-items:center;border:1px solid rgba(11,37,64,.1)}
 .prompt span{flex:1;min-width:0;font-size:.98rem;line-height:1.45}
 
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);margin-top:clamp(2.5rem,5vw,4rem);text-align:left}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);margin-top:clamp(2.5rem,5vw,4rem);text-align:left}
 .contact form{display:grid;gap:.75rem}
 .contact input,.contact textarea{font:400 1.05rem var(--sans);padding:1rem 1.15rem;border-radius:1rem;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#fff;resize:vertical}
 .contact input::placeholder,.contact textarea::placeholder{color:#fff;opacity:.5}
@@ -280,7 +280,7 @@ footer nav a:hover{text-decoration:underline}
   .bar nav{display:none}
   .bar .pill.sm{display:none}
   .langs{margin:0 .5rem 0 0}
-  .three,.steps,.contact,.about{grid-template-columns:1fr}
+  .three,.steps,.contact,.about{grid-template-columns:minmax(0,1fr)}
   .tile.a,.tile.b,.tile.c,.tile.d{grid-column:1/-1;min-height:0}.tile.c{min-height:20rem}.tile.d{min-height:20rem}
   .goal form{flex-direction:column;border-radius:1.5rem;padding:.5rem}.goal input{text-align:center}
   .portrait{max-width:16rem}
@@ -409,7 +409,8 @@ section.pause{background:var(--ice);color:var(--ink);text-align:center;padding:c
 .hero .act{margin-top:clamp(1.75rem,3vw,2.5rem)}
 .hero .act .hint{margin-top:.9rem}
 .price .amount.word{font-size:clamp(3.4rem,9vw,7rem);line-height:1.02;padding-top:.1em}
-.contact .pair{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.contact .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.75rem}
+.contact input,.contact textarea{min-width:0;width:100%}
 .ways .hint a{display:inline;padding:0;background:none;border-radius:0}
 .ways .hint a:hover{background:none;text-decoration:underline}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;border:0;margin:.15rem 0;padding:0}
@@ -418,7 +419,7 @@ section.pause{background:var(--ice);color:var(--ink);text-align:center;padding:c
 .chips span{display:inline-block;font:500 .9rem var(--sans);padding:.45rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.22)}
 .chips input:checked+span{background:var(--mint);border-color:var(--mint);color:var(--night)}
 .chips input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:420px){.contact .pair{grid-template-columns:1fr}}
+@media(max-width:420px){.contact .pair{grid-template-columns:minmax(0,1fr)}}
 
 .bar nav a{font-size:.92rem;margin-left:1.5rem}
 .mnav{display:none;position:relative}
