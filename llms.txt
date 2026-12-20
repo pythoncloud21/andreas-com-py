@@ -98,8 +98,10 @@ The full list of recordings is at the end of this file.
 - Can I come if I am seeing a doctor or therapist? Yes, in addition to them. Please let them know and keep following their advice.
 
 ## How to book
-- Write to Andreas through the contact section: [in English](https://andreas.com.py/#contact), [auf Deutsch](https://andreas.com.py/de/#contact) or [en español](https://andreas.com.py/es/#contact). It has a message form, WhatsApp and Signal. There is no online booking yet.
-- Andreas answers within 24 hours. You agree on a time together; he then sends the payment options. Cancelling or rescheduling is free up to 7 days before; 50% of the price from 7 days to 48 hours before; the full price within 48 hours or for a no-show. Price: [English](https://andreas.com.py/#price), [Deutsch](https://andreas.com.py/de/#price), [español](https://andreas.com.py/es/#price). Privacy: [English](https://andreas.com.py/privacy.html), [Deutsch](https://andreas.com.py/de/privacy.html), [español](https://andreas.com.py/es/privacy.html)
+- Book a session online: [in English](https://cal.com/plebcoach21/session), [auf Deutsch](https://cal.com/plebcoach21/sitzung) or [en español](https://cal.com/plebcoach21/sesion). Andreas confirms the time.
+- Free 10-minute introduction call: [in English](https://cal.com/plebcoach21/intro), [auf Deutsch](https://cal.com/plebcoach21/kennenlernen) or [en español](https://cal.com/plebcoach21/primera-llamada).
+- Or write to Andreas through the contact section: [in English](https://andreas.com.py/#contact), [auf Deutsch](https://andreas.com.py/de/#contact) or [en español](https://andreas.com.py/es/#contact). It has a message form, WhatsApp and Signal.
+- Andreas answers within 24 hours. Once the time is set, he sends the payment options. Cancelling or rescheduling is free up to 7 days before; 50% of the price from 7 days to 48 hours before; the full price within 48 hours or for a no-show. Price: [English](https://andreas.com.py/#price), [Deutsch](https://andreas.com.py/de/#price), [español](https://andreas.com.py/es/#price). Privacy: [English](https://andreas.com.py/privacy.html), [Deutsch](https://andreas.com.py/de/privacy.html), [español](https://andreas.com.py/es/privacy.html)
 
 ## Main pages
 - [Start page](https://andreas.com.py/): also in [German](https://andreas.com.py/de/) and [Spanish](https://andreas.com.py/es/)
